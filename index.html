@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="author" content="Erfan Karami">
-    <meta name="image" property="og:image" content="images/ChatGPT Image Aug 22, 2026, 05_52_19 PM.png">
 
     <link rel="stylesheet" href="bootstrap/css/bootstrap.css">
     <link rel="stylesheet" href="style.css">
@@ -67,7 +66,7 @@
   <div class="container my-5">
     <div class="col-sm-12 col-xl-10 introduce mx-auto mb-3 text-center">
       <img class=" introduce-image" 
-        src="images/placeholder-20px.jpg" 
+        src="images/ChatGPT Image Aug 22, 2026, 05_52_19 PM.png" 
         data-src="images/ChatGPT Image Aug 22, 2026, 05_52_19 PM.png" 
         alt=""
       >
@@ -448,15 +447,16 @@
     });
 
 ///////// introduce image/////////
-    const $img = $('.introduce-image');
-    const highResSrc = $img.data('src');
-    if (highResSrc) {
-      const tempImg = new Image();
-      tempImg.onload = function() {
-        $img.attr('src', highResSrc).addClass('loaded');
-      };
-      tempImg.src = highResSrc;
-    }
+
+    // const $img = $('.introduce-image');
+    // const highResSrc = $img.data('src');
+    // if (highResSrc) {
+    //   const tempImg = new Image();
+    //   tempImg.onload = function() {
+    //     $img.attr('src', highResSrc).addClass('loaded');
+    //   };
+    //   tempImg.src = highResSrc;
+    // }
 
 ///////introduce text///////
   const sentences = ["I'm Erfan Karami","I'm a Web Developer", "I'm a UI/UX Designer" ];
